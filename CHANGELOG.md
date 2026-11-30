@@ -18,8 +18,7 @@ fixes, minor = new features, major = changes that need manual steps.
 ## [1.1.3] - 2026-11-30
 
 Security and maintenance update. Re-run the install command to get it; your
-blog is backed
-up first, as always.
+blog is backed up first, as always.
 
 ### Security
 - **cloudflared 2026.11.1 → 2026.11.2.** Updates the Go networking and crypto
