@@ -6,7 +6,7 @@
 # GHOST_IMAGE_HOLD is set by setup.sh only to avoid a downgrade (see there).
 services:
   ghost:
-    image: ${GHOST_IMAGE:-${GHOST_IMAGE_HOLD:-ghost:6.78.0-alpine}}
+    image: ${GHOST_IMAGE:-${GHOST_IMAGE_HOLD:-ghost:6.79.0-alpine}}
     container_name: ghost
     restart: unless-stopped
     environment:
@@ -126,7 +126,7 @@ services:
         max-file: "3"
 
   cloudflared:
-    image: ${CLOUDFLARED_IMAGE:-cloudflare/cloudflared:2026.11.1}
+    image: ${CLOUDFLARED_IMAGE:-cloudflare/cloudflared:2026.11.2}
     container_name: cloudflared
     restart: unless-stopped
     command: tunnel --no-autoupdate run

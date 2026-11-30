@@ -15,6 +15,30 @@ docs/update-check/ files in the same PR. Patch = version/security bumps and
 fixes, minor = new features, major = changes that need manual steps.
 -->
 
+## [1.1.3] - 2026-11-30
+
+Maintenance update. Re-run the install command to get it; your blog is backed
+up first, as always.
+
+### Security
+- **cloudflared 2026.11.1 → 2026.11.2.** Updates the Go networking and crypto
+  libraries the tunnel is built with, which fixes
+  [CVE-2026-78661](https://osv.dev/vulnerability/GO-2026-6860) (high, a
+  slowdown triggered by crafted HTML in `golang.org/x/net`) found in the old
+  image, and makes the tunnel read a stream's protocol version in full
+  ([release notes](https://github.com/cloudflare/cloudflared/blob/2026.11.2/RELEASE_NOTES)).
+
+### Changed
+- **Ghost 6.78.0 → 6.79.0.** Adds separate web and email visibility settings
+  for cards, keeps restricted card text out of newsletter inbox previews, stops
+  partly set card visibility from falling back to public, and fixes staff
+  sign-in after a password reset and upgrades on invite-only sites
+  ([release notes](https://github.com/TryGhost/Ghost/releases/tag/v6.79.0)).
+  Ghost published 11 new security advisories on 13 November; all of them were
+  already fixed in Ghost 6.76.0 or 6.77.0, so blogs on Ghostberry 1.1.2 were
+  not affected
+  ([Ghost advisories](https://github.com/TryGhost/Ghost/security/advisories)).
+
 ## [1.1.2] - 2026-11-20
 
 Security and maintenance update. Re-run the install command to get it; your
