@@ -17,7 +17,8 @@ fixes, minor = new features, major = changes that need manual steps.
 
 ## [1.1.3] - 2026-11-30
 
-Maintenance update. Re-run the install command to get it; your blog is backed
+Security and maintenance update. Re-run the install command to get it; your
+blog is backed
 up first, as always.
 
 ### Security
@@ -34,9 +35,7 @@ up first, as always.
   partly set card visibility from falling back to public, and fixes staff
   sign-in after a password reset and upgrades on invite-only sites
   ([release notes](https://github.com/TryGhost/Ghost/releases/tag/v6.79.0)).
-  Ghost published 11 new security advisories on 13 November; all of them were
-  already fixed in Ghost 6.76.0 or 6.77.0, so blogs on Ghostberry 1.1.2 were
-  not affected
+  No new Ghost security advisories since 1.1.2
   ([Ghost advisories](https://github.com/TryGhost/Ghost/security/advisories)).
 
 ## [1.1.2] - 2026-11-20
