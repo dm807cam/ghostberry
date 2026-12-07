@@ -15,6 +15,37 @@ docs/update-check/ files in the same PR. Patch = version/security bumps and
 fixes, minor = new features, major = changes that need manual steps.
 -->
 
+## [1.1.3] - 2026-12-07
+
+Security and maintenance update. Re-run the install command to get it; your
+blog is backed up first, as always.
+
+### Security
+- **cloudflared 2026.11.1 → 2026.12.0.** 2026.11.2 updates the Go networking
+  and crypto libraries the tunnel is built with, which fixes
+  [CVE-2026-78661](https://osv.dev/vulnerability/GO-2026-6860) (high, a
+  slowdown triggered by crafted HTML in `golang.org/x/net`) found in the old
+  image, and makes the tunnel read a stream's protocol version in full
+  ([2026.11.2 release notes](https://github.com/cloudflare/cloudflared/blob/2026.11.2/RELEASE_NOTES)).
+  2026.12.0 rebuilds on a newer base image, which drops a high-severity
+  `libzstd1` issue, and reconnects more reliably after Cloudflare moves your
+  tunnel to another region
+  ([2026.12.0 release notes](https://github.com/cloudflare/cloudflared/blob/2026.12.0/RELEASE_NOTES)).
+
+### Changed
+- **Ghost 6.78.0 → 6.81.2.** Adds separate web and email visibility settings
+  for cards, headings in call-to-action cards, and new Admin colours. Fixes include restricted card text no longer showing in
+  newsletter inbox previews, scheduled posts that were unscheduled in bulk no
+  longer publishing anyway, paid checkouts no longer failing on long names,
+  and staff sign-in after a password reset
+  ([6.79.0](https://github.com/TryGhost/Ghost/releases/tag/v6.79.0),
+  [6.80.0](https://github.com/TryGhost/Ghost/releases/tag/v6.80.0),
+  [6.81.0](https://github.com/TryGhost/Ghost/releases/tag/v6.81.0),
+  [6.81.1](https://github.com/TryGhost/Ghost/releases/tag/v6.81.1),
+  [6.81.2](https://github.com/TryGhost/Ghost/releases/tag/v6.81.2)).
+  No new Ghost security advisories since Ghost 6.78.0
+  ([Ghost advisories](https://github.com/TryGhost/Ghost/security/advisories)).
+
 ## [1.1.2] - 2026-11-20
 
 Security and maintenance update. Re-run the install command to get it; your
