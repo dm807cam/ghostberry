@@ -33,9 +33,8 @@ blog is backed up first, as always.
   ([2026.12.0 release notes](https://github.com/cloudflare/cloudflared/blob/2026.12.0/RELEASE_NOTES)).
 
 ### Changed
-- **Ghost 6.78.0 → 6.81.2.** Adds comment analytics, separate web and email
-  visibility settings for cards, headings in call-to-action cards, and new
-  Admin colours. Fixes include restricted card text no longer showing in
+- **Ghost 6.78.0 → 6.81.2.** Adds separate web and email visibility settings
+  for cards, headings in call-to-action cards, and new Admin colours. Fixes include restricted card text no longer showing in
   newsletter inbox previews, scheduled posts that were unscheduled in bulk no
   longer publishing anyway, paid checkouts no longer failing on long names,
   and staff sign-in after a password reset
@@ -44,7 +43,7 @@ blog is backed up first, as always.
   [6.81.0](https://github.com/TryGhost/Ghost/releases/tag/v6.81.0),
   [6.81.1](https://github.com/TryGhost/Ghost/releases/tag/v6.81.1),
   [6.81.2](https://github.com/TryGhost/Ghost/releases/tag/v6.81.2)).
-  No new Ghost security advisories since 1.1.2
+  No new Ghost security advisories since Ghost 6.78.0
   ([Ghost advisories](https://github.com/TryGhost/Ghost/security/advisories)).
 
 ## [1.1.2] - 2026-11-20
